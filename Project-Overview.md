@@ -1,8 +1,6 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 # Overview
 
-The goal of this project is to create a custom image using Yocto, on which the application will run. The application will provide a graphical user interface (GUI) for displaying data from a remote sensor. The backend acts as a server and an intermediate layer in the hierarchy, while the application serves as a client. The sensor sends data to the backend via a REST API, and the application also communicates with the backend through the same REST API to retrieve and display the data. This application will serve as an additional user interface alongside the existing website frontend.
+The goal of this project is to create a custom image using Yocto, on which the application will run. The application will provide a graphical user interface (GUI) for displaying data from remote sensors. These sensors are based on ESP32 microcontrollers and measure temperature, humidity, and pressure. The backend acts as a server and an intermediate layer in the hierarchy, while the application serves as a client. The sensors send data to the backend via a REST API, and the application also communicates with the backend through the same REST API to retrieve and display the data. The GUI application, running on a Raspberry Pi, will additionally support automatic screen management — it will go to sleep and wake up depending on motion detection. This application will serve as an additional user interface alongside the existing website frontend.
 
 <img width="1229" height="783" alt="image" src="https://github.com/user-attachments/assets/815428b2-1e0e-43a8-ac2e-93114bac72f5" />
 
