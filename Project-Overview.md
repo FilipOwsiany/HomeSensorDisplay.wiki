@@ -32,11 +32,11 @@ For this project, I am planning to use scripts related to Yocto assignments.
 n.a.
 
 # Source Code Organization
-All project will be posted in this repository.
+All project will be posted in this repository (https://github.com/FilipOwsiany/HomeSensorDisplay).
 
 # Team project members:
 * Filip Owsiany (https://github.com/FilipOwsiany)
 
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+https://github.com/users/FilipOwsiany/projects/2/views/1
