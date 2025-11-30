@@ -32,7 +32,9 @@ For this project, I am planning to use scripts related to Yocto assignments.
 n.a.
 
 # Source Code Organization
-All project will be posted in this repository (https://github.com/FilipOwsiany/HomeSensorDisplay).
+* Yocto repository: https://github.com/FilipOwsiany/HomeSensorDisplay
+* Kernel module repository: https://github.com/FilipOwsiany/HomeSensorKernel
+* Application repository: https://github.com/FilipOwsiany/HomeSensorGUI
 
 # Team project members:
 * Filip Owsiany (https://github.com/FilipOwsiany)
