@@ -42,3 +42,6 @@ n.a.
 
 # Schedule Page
 https://github.com/users/FilipOwsiany/projects/2/views/1
+
+# Filip's Final Project Video
+https://github.com/FilipOwsiany/HomeSensorDisplay/wiki/Filip's-Final-Project-Video
